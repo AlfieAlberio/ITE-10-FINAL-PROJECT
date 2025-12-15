@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Alfie D. Alberio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <header>
+        <div class="profile-picture-container">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+            <img src="image/sulod/prof.jpg" alt="Profile Picture" class="profile-picture" />
+        </div>
+        <h1>Welcome, Alfie D. Alberio</h1>
+        <p>Designing Beautiful, User-Friendly Websites</p>
+    </header>
+
+    <section class="intro card">
+        <p>I I’m passionate about creating beautiful and simple websites. I enjoy learning, exploring new ideas, and building sites that people love to use.</p>
+        <a href="about.html"><button>About Me</button></a>
+        <a href="projects.html"><button>My Projects</button></a>
+        <a href="contact.html"><button>Contact Me</button></a>
+    </section>
+
+    <footer>
+        <p>Contact me at: <a href="mailto:alberioalfie@gmail.com">alfiealberio@gmail.com</a></p>
+        <button onclick="logout()">Logout</button>
+    </footer>
+
+    <script>
+        // Check if the user is logged in
+        if (!localStorage.getItem('loggedIn')) {
+            window.location.href = 'login.html'; 
+        }
+
+        // Logout Functionality with Confirmation Message
+        function logout() {
+            const confirmation = confirm("Are you sure you want to log out?");
+            if (confirmation) {
+                localStorage.removeItem('loggedIn');
+                window.location.href = 'login.html'; 
+            }
+        }
+    </script>
+</body>
+</html>

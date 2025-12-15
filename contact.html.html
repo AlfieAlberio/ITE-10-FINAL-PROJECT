@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Alfie D. Alberio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <section class="contact-page">
+        <div class="contact-container">
+
+            <!-- Left Column: Contact Info -->
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <p>If you would like to get in touch, feel free to reach out to me via the following:</p>
+                <p>Email: <a href="mailto:alberioalfie@gmail.com">alberioalfie@gmail.com</a></p>
+                <p>Phone: 09811554541</p>
+                <p>Facebook: <a href="https://www.facebook.com/alfax.alfax.31" target="_blank">Link Profile</a></p>
+            </div>
+
+            <!-- Right Column: Contact Form -->
+            <div class="contact-form">
+                <form>
+                    <div>
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div>
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div>
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Type your message here" rows="4" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Back to Home Button -->
+        <footer class="back-home">
+            <p>Back to <a href="index.html">Home</a></p>
+        </footer>
+    </section>
+
+    <script>
+        // Check if the user is logged in
+        if (!localStorage.getItem('loggedIn')) {
+            // Redirect to login page if not logged in
+            window.location.href = 'login.html';
+        }
+    </script>
+</body>
+</html>
